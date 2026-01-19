@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/cherry/static/css/main.e1e94092.css",
+    "main.js": "/cherry/static/js/main.776594c4.js",
+    "static/js/453.1e786e04.chunk.js": "/cherry/static/js/453.1e786e04.chunk.js",
+    "static/media/indian-hero.jpg": "/cherry/static/media/indian-hero.b4060b01e0c32a7c61a4.jpg",
+    "static/media/latest2.jpg": "/cherry/static/media/latest2.ac6bcf3aaf3a9f95d521.jpg",
+    "static/media/latest1.jpg": "/cherry/static/media/latest1.100947cc7af14f356d63.jpg",
+    "static/media/8.png": "/cherry/static/media/8.a7e54f6afe4ef6a7d909.png",
+    "static/media/3.png": "/cherry/static/media/3.2f4f66cacb1d924b88b0.png",
+    "static/media/4.png": "/cherry/static/media/4.e08b8bb3e69a08348350.png",
+    "static/media/5.png": "/cherry/static/media/5.2cb13051082e2fbab528.png",
+    "static/media/1.png": "/cherry/static/media/1.eb0d6fe36d795c741df0.png",
+    "index.html": "/cherry/index.html",
+    "main.e1e94092.css.map": "/cherry/static/css/main.e1e94092.css.map",
+    "main.776594c4.js.map": "/cherry/static/js/main.776594c4.js.map",
+    "453.1e786e04.chunk.js.map": "/cherry/static/js/453.1e786e04.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e1e94092.css",
+    "static/js/main.776594c4.js"
+  ]
+}
