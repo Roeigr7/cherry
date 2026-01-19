@@ -1,0 +1,25 @@
+.countdown-timer {
+  position: sticky;
+  top: 59px; /* Below navbar height */
+  z-index: 99;
+  width: 100%;
+  background-color: #ff4444;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* Mobile styles */
+@media (max-width: 768px) {
+  .countdown-timer {
+    position: fixed;
+    top: 0; /* At the very top of the screen */
+    left: 0;
+    right: 0;
+    font-size: 14px;
+    padding: 8px;
+    z-index: 999; /* Below navbar's z-index of 10000 */
+  }
+}

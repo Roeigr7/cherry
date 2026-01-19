@@ -1,0 +1,180 @@
+.navbar {
+  background-color: #160E0B;
+  padding: 0rem 29px;
+  height:59px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(22, 14, 11, 1);
+  transition: background-color 0.3s ease;
+}
+
+.navbar-logo-container {
+  width: 172px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.navbar-logo {
+height:30px;
+width: auto;
+}
+
+.navbar-menu {
+  background-color: #160E0B;
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+  max-width: 1440px;
+  padding-right: 152px;
+  height: 100%;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+
+.navbar-menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+  font-size: 1.5625rem;
+}
+
+.navbar-menu a:hover {
+  color: #ff6b6b;
+}
+
+/* Hamburger Menu Styles */
+.hamburger {
+  display: none;
+  width: 24px;
+  height: 24px;
+  background: white;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  padding: 0;
+  position: absolute;
+  right: 14px;
+  top: 36px;
+  transform: translateY(-50%);
+  border:1px solid black;
+  transition: all 0.3s linear;
+}
+
+.hamburger.open {
+  width: 12px;
+  height: 12px;
+  background: transparent;
+  border-color: transparent;
+}
+
+.hamburger span,
+.hamburger span::before,
+.hamburger span::after {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 10px;
+  height: 1px;
+  background: black;
+  transition: all 0.3s linear;
+
+}
+
+.hamburger span {
+  transform: translate(-50%, -50%);
+}
+
+.hamburger span::before {
+  content: '';
+  transform: translate(-50%, -50%) translateY(-5.8px);
+}
+
+.hamburger span::after {
+  content: '';
+  transform: translate(-50%, -50%) translateY(5.8px);
+}
+
+.hamburger.open span {
+  opacity: 1;
+}
+
+.hamburger.open span::before,
+.hamburger.open span::after {
+  background: white;
+  width: 12px;
+  height: 1px;
+}
+
+.hamburger.open span::before {
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.hamburger.open span::after {
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+/* Mobile Menu Styles */
+.mobile-menu {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: #000000;
+  flex-direction: column;
+  padding-top: 100px;
+  z-index: 9999;
+}
+
+.mobile-menu a {
+  color: white;
+  text-decoration: none;
+  padding: 1rem 2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+}
+
+.mobile-menu a:hover {
+  color: #ff6b6b;
+}
+
+/* Mobile Navigation Media Query */
+@media (max-width: 768px) {
+  .navbar {
+    background-color: transparent;
+    box-shadow: none;
+    border: none;
+    height: 59px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10000;
+  }
+
+  .navbar-menu {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+    z-index: 10001;
+  }
+
+  .mobile-menu.open {
+    display: flex;
+  }
+
+  .mobile-menu:not(.open) {
+    display: none;
+  }
+}
